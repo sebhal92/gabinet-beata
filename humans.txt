@@ -15,4 +15,3 @@ Tools: VS Code, Git, Linux
 
 /* THANKS */
 Thanks to the open-source community.
-\

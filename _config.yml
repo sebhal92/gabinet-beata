@@ -1,6 +1,6 @@
 title: "Beata Stróżna - Gabinet Masażu Leczniczego"
 description: "Profesjonalny gabinet masażu leczniczego w Jelczu-Laskowicach. Oferuję masaże lecznicze, relaksacyjne oraz rehabilitację. Umów wizytę telefonicznie."
-url: "https://masazleczniczybeata.pl/"
+url: "https://masazleczniczybeata.pl"
 
 # GitHub Pages – disable default theme
 theme: null
@@ -21,9 +21,6 @@ exclude:
   - node_modules/
   - package.json
   - package-lock.json
-  - robots.txt
-  - security.txt
-  - humans.txt
 
 # Include assets folder
 include:
@@ -33,15 +30,6 @@ include:
 kramdown:
   input: GFM
 
-# Performance optimizations
+# Sitemap (supported by GitHub Pages)
 plugins:
-  - jekyll-minifier
   - jekyll-sitemap
-
-jekyll-minifier:
-  remove_comments: true
-  remove_intertag_spaces: true
-  collapse_whitespace: true
-  remove_quotes: true
-  compress_css: true
-  compress_javascript: true

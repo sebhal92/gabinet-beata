@@ -1,8 +1,8 @@
 {
   "name": "Beata Stróżna - Gabinet Masażu Leczniczego",
-  "short_name": "Beata Strózna",
+  "short_name": "Beata Stróżna",
   "start_url": "/",
-  "display": "standalone",
+  "display": "browser",
   "background_color": "#ffffff",
   "theme_color": "#225abc",
   "icons": [

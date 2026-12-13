@@ -14,4 +14,4 @@ Hosting: GitHub Pages
 Tools: VS Code, Git, Linux
 
 /* THANKS */
-Thanks to the open-source community..
+Thanks to the open-source community.

@@ -99,11 +99,11 @@ permalink: /galeria.html
 </div>
 
 <div id="lightbox" class="hidden fixed inset-0 z-[100] bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 select-none">
-    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-clinical-white hover:text-primary-fixed-dim transition-colors z-50">
+    <button onclick="closeLightbox()" aria-label="Zamknij podgląd" class="absolute top-6 right-6 text-clinical-white hover:text-primary-fixed-dim transition-colors z-50">
         <span class="material-symbols-outlined text-4xl">close</span>
     </button>
     
-    <button onclick="prevImage()" class="absolute left-4 top-1/2 -translate-y-1/2 text-clinical-white hover:text-primary-fixed-dim transition-colors bg-black/30 p-2 rounded-full backdrop-blur-sm">
+    <button onclick="prevImage()" aria-label="Poprzednie zdjęcie" class="absolute left-4 top-1/2 -translate-y-1/2 text-clinical-white hover:text-primary-fixed-dim transition-colors bg-black/30 p-2 rounded-full backdrop-blur-sm">
         <span class="material-symbols-outlined text-4xl">chevron_left</span>
     </button>
 
@@ -111,7 +111,7 @@ permalink: /galeria.html
         <img id="lightboxImg" class="max-w-full max-h-[90vh] object-contain rounded shadow-2xl" src="" alt=""/>
     </div>
 
-    <button onclick="nextImage()" class="absolute right-4 top-1/2 -translate-y-1/2 text-clinical-white hover:text-primary-fixed-dim transition-colors bg-black/30 p-2 rounded-full backdrop-blur-sm">
+    <button onclick="nextImage()" aria-label="Następne zdjęcie" class="absolute right-4 top-1/2 -translate-y-1/2 text-clinical-white hover:text-primary-fixed-dim transition-colors bg-black/30 p-2 rounded-full backdrop-blur-sm">
         <span class="material-symbols-outlined text-4xl">chevron_right</span>
     </button>
 </div>

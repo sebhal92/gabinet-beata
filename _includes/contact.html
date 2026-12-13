@@ -100,6 +100,9 @@
                     <label class="block font-label-md text-label-md text-on-surface mb-2" for="message">Wiadomość</label>
                     <textarea class="w-full bg-background border-outline-variant rounded-lg focus:ring-primary focus:border-primary px-4 py-3" id="message" name="message" placeholder="W czym mogę pomóc?" required rows="4"></textarea>
                 </div>
+
+                <!-- Pole-pułapka antyspamowa: niewidoczne dla ludzi, boty je wypełniają -->
+                <input type="text" name="website" id="website" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off" aria-hidden="true">
                 
                 <div class="flex flex-col gap-1">
                     <div class="flex items-start gap-3">

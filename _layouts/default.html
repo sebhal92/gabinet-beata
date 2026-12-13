@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="pl">
+<html lang="pl">
 {% include head.html %}
 <body class="bg-mint-bg font-body-md text-on-surface">
 
+    <a href="#main-content" class="skip-link">Przejdź do treści</a>
+
     {% include nav.html %}
 
-    <main>
+    <main id="main-content">
         {{ content }}
     </main>
 

@@ -1,4 +1,40 @@
-/* === TAILWIND === */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Cień kart (klasa ambient-shadow, do tej pory bez definicji) */
+.ambient-shadow { box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); }
+
+/* Karta "szklana" (o-mnie) */
+.glass-card { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+
+/* Tekst prawny (polityka prywatności) */
+.legal-content { line-height: 1.7; }
+
+/* Skip link - widoczny tylko przy nawigacji klawiatura */
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -100px;
+  z-index: 9999;
+  padding: .6rem 1.2rem;
+  background: #36b2b2;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 2rem;
+  text-decoration: none;
+  transition: top .2s;
+}
+.skip-link:focus { top: 1rem; }
+
+/* Widoczny fokus dla klawiatury */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #36b2b2;
+  outline-offset: 2px;
+}
+
+/* Plynne przewijanie tylko, gdy uzytkownik nie woli ograniczonego ruchu */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}

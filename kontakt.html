@@ -5,10 +5,10 @@ description: "Umów wizytę: ul. Makowa 14, 55-220 Jelcz-Laskowice, tel. +48 782
 permalink: /kontakt.html
 ---
 
-<main class="pt-20 flex-grow">
+<div class="pt-20 flex-grow">
     {% include contact.html %}
     {% include map.html %}
-</main>
+</div>
 
 <script>
     const scriptURL = 'https://script.google.com/macros/s/AKfycbyc_JYHkB7o1MPV3yD1-6gynHheu4VQRZ1boPlU-uhn8HdtbxjLZyzIPZmQ7eoB4-e_vw/exec';
@@ -32,11 +32,20 @@ permalink: /kontakt.html
 
     checkbox.addEventListener('change', toggleButton);
 
+    const honeypot = document.getElementById('website');
+
     form.addEventListener('submit', e => {
         e.preventDefault();
         
         if (!checkbox.checked) {
             consentError.classList.remove('hidden');
+            return;
+        }
+
+        if (honeypot && honeypot.value.trim() !== '') {
+            alert('Dziękuję za wiadomość! Odpowiem najszybciej jak to możliwe.');
+            form.reset();
+            toggleButton();
             return;
         }
 
